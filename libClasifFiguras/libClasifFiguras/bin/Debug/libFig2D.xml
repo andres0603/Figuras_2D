@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>libFig2D</name>
+    </assembly>
+    <members>
+        <member name="P:libFig2D.clsFiguras2D.Area">
+            <summary>
+                Contiene el valor del area
+            </summary>
+        </member>
+        <member name="P:libFig2D.clsFiguras2D.Perimetro">
+            <summary>
+                Contiene el valor del perimetro
+            </summary>
+        </member>
+        <member name="P:libFig2D.clsFiguras2D.StrError">
+            <summary>
+                Contiene el mensaje de error
+            </summary>
+        </member>
+        <member name="M:libFig2D.clsFiguras2D.HallarArea">
+            <summary>
+                Para hallar el area, metodo es abstracto, implemetar
+            </summary>
+            <returns>Retorna el area de la figura</returns>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,14 @@
+D:\Proyecto2\libFig2D\libFig2D\bin\Debug\libFig2D.xml
+D:\Proyecto2\libFig2D\libFig2D\bin\Debug\libFig2D.dll
+D:\Proyecto2\libFig2D\libFig2D\bin\Debug\libFig2D.pdb
+D:\Proyecto2\libFig2D\libFig2D\obj\Debug\libFig2D.csproj.AssemblyReference.cache
+D:\Proyecto2\libFig2D\libFig2D\obj\Debug\libFig2D.csproj.CoreCompileInputs.cache
+D:\Proyecto2\libFig2D\libFig2D\obj\Debug\libFig2D.dll
+D:\Proyecto2\libFig2D\libFig2D\obj\Debug\libFig2D.pdb
+E:\Proyecto2\libFig2D\libFig2D\bin\Debug\libFig2D.xml
+E:\Proyecto2\libFig2D\libFig2D\bin\Debug\libFig2D.dll
+E:\Proyecto2\libFig2D\libFig2D\bin\Debug\libFig2D.pdb
+E:\Proyecto2\libFig2D\libFig2D\obj\Debug\libFig2D.csproj.AssemblyReference.cache
+E:\Proyecto2\libFig2D\libFig2D\obj\Debug\libFig2D.csproj.CoreCompileInputs.cache
+E:\Proyecto2\libFig2D\libFig2D\obj\Debug\libFig2D.dll
+E:\Proyecto2\libFig2D\libFig2D\obj\Debug\libFig2D.pdb
